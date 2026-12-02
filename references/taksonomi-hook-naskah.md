@@ -3,7 +3,7 @@
 Rujukan lapis (4) SKILL.md script-analyzer. Diadaptasi dari
 taksonomi pola hook & CTA video-analyzer (`pola-hook-cta.md` di
 skill itu, asal-usulnya pendekatan video-analyze/Mharis-code, MIT)
-dan doktrin hook pembentuk-naskah §4 — ditulis ulang untuk objek
+dan doktrin hook script-forge §4 — ditulis ulang untuk objek
 **teks**: di sini tidak ada frame pertama dan tidak ada audio; yang
 ada baris, kolom niat visual (bila formatnya menyediakan), dan
 penanda struktur. Bila objeknya video, pakai rujukan asalnya di
@@ -20,7 +20,7 @@ buktinya dan hitungannya (0 kemunculan).
 
 ## Jendela hook pada teks
 
-Doktrin hook pembentuk-naskah §4.1 mengukur hook dalam **waktu**:
+Doktrin hook script-forge §4.1 mengukur hook dalam **waktu**:
 15 detik pertama memuat subjek + taruhan/pertanyaan, janji dibayar
 paling lambat di 30 detik pertama. Pada teks, waktu diterjemahkan
 ke kata dengan tempo acuan yang sama:
@@ -69,7 +69,7 @@ Satu hook boleh dua kategori (utama + pendamping) — sebutkan
 keduanya dan mana yang dominan, masing-masing dengan buktinya.
 Kategori yang tidak ada buktinya tidak dipaksakan.
 
-Catatan mode (dari doktrin pembentuk-naskah §4.2, untuk memeriksa
+Catatan mode (dari doktrin script-forge §4.2, untuk memeriksa
 kesesuaian hook dengan mode teramati di lapis (2)): DOKUMENTER
 menuju Question/taruhan berbasis fakta anomali; DRAMATIS menuju
 Story Open (cold open); "Bayangkan…/Imagine…" adalah satu pilihan

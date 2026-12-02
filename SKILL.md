@@ -10,8 +10,7 @@ description: >-
   menunjuk baris/bab — dengan kutipan verbatim dan label bukti di
   setiap klaim. Padanan video-analyzer untuk masukan berupa teks:
   video-analyzer membedah video jadi, skill ini membedah naskahnya.
-  Mengkonsumsi naskah_cek.py milik script-forge (folder
-  `pembentuk-naskah`) sebagai alat ukur
+  Mengkonsumsi naskah_cek.py milik script-forge sebagai alat ukur
   (lint/ukur/kontras), bukan menggantikannya. Use when the user says
   "analisis naskah ini", "bedah naskah", "script analyzer",
   "bedah transkrip ini", "pelajari naskah acuan", "cek naskah ini
@@ -83,7 +82,7 @@ bukti yang bisa ditunjuk bukan analisis — itu karangan.**
 | Skill | Objek | Pertanyaan yang dijawab |
 |---|---|---|
 | **script-analyzer** (ini) | Berkas naskah / transkrip | "Bagaimana naskah ini dibangun, dan apakah ia menepati aturannya sendiri?" |
-| **script-forge** (folder `pembentuk-naskah`) | — (menulis) | "Tulis naskah baru dari riset." Analis tidak menulis ulang naskah; rekomendasi ≠ revisi. |
+| **script-forge** | — (menulis) | "Tulis naskah baru dari riset." Analis tidak menulis ulang naskah; rekomendasi ≠ revisi. |
 | **naskah_cek.py** | Berkas naskah format kami | Alat UKUR (lint/ukur/kontras). Skill ini *menafsirkan* hasil ukurnya + membaca struktur; tidak menduplikasi hitungannya. |
 | **video-analyzer** | Video jadi (URL/file) | Bila objeknya video, pakai itu. Bila yang tersedia hanya transkripnya, pakai skill ini dan nyatakan di Basis bukti bahwa objeknya teks transkrip, bukan video. |
 | **video-qa** | Video produksi sendiri | QC rilis; analis naskah berhenti di teks. |
@@ -176,8 +175,7 @@ itu, bukan nomor karangan yang menyamar sebagai struktur asli.
 
 ### Tahap 1 — Ukur (alat dulu, baca kemudian)
 
-Untuk naskah format kami, jalankan alat milik script-forge (folder
-`pembentuk-naskah`) apa adanya (skill ini tidak menulis ulang
+Untuk naskah format kami, jalankan alat milik script-forge apa adanya (skill ini tidak menulis ulang
 hitungannya):
 
 **Prasyarat keras:** script-forge harus terpasang. Alat ukur
@@ -186,7 +184,7 @@ hitungannya):
 format kami" di Tahap 1 ini **tidak berjalan** — yang tersisa hanya
 jalur hitung sekali pakai untuk naskah pihak lain/transkrip polos di
 bawah. `<script-forge>` di perintah berikut = folder instalasi
-script-forge (folder `pembentuk-naskah` pada repo script-forge):
+script-forge:
 
 ```
 python3 -I <script-forge>/scripts/naskah_cek.py lint    <naskah.md> --bahasa id|en
@@ -539,7 +537,7 @@ jujur adalah bagian dari presisi, bukan kelemahan laporan.
 
 ## Hubungan dengan skill lain
 
-- **script-forge (folder `pembentuk-naskah`)** — pasangan dua arah
+- **script-forge** — pasangan dua arah
   dan **prasyarat instalasi** skill ini: ia
   MENULIS, skill ini MEMBEDAH. Keluarannya (`naskah_cek.py`,
   pita mode di `references/mode-tutur.md` §4, doktrin hook §4)

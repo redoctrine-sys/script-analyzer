@@ -6,7 +6,7 @@ yang dinyatakan sebagai fakta, apakah naskah menandai sumbernya,
 dan — hanya bila lembar fakta pendamping tersedia — apakah klaim
 itu tertopang bahan. Audit ini **bukan verifikasi kebenaran**:
 menyatakan klaim pihak lain benar atau salah adalah pekerjaan riset
-dengan sumber eksternal (gerbang bahan pembentuk-naskah §2), bukan
+dengan sumber eksternal (gerbang bahan script-forge §2), bukan
 analisis teks.
 
 ## Dua mode — tentukan dari masukan, catat di lapis (0)
@@ -85,7 +85,7 @@ tentang teks, bukan tentang kebenaran isinya.
    rumusannya berdampingan.
 4. **Dramatisasi bertanda (DRAMATIS):** ambil % `rekon=` lapis 1–2
    dan lapis 3 dari keluaran `ukur`; lapis 1–2 di atas 15% = di luar
-   pagar pembentuk-naskah §1.2. **Uji hapus-rekon** (dari
+   pagar script-forge §1.2. **Uji hapus-rekon** (dari
    mode-tutur.md §2.3): baca naskah dengan semua baris `rekon=`
    dianggap tidak ada — bila rantai faktualnya rusak, ada fakta
    yang diselundupkan ke dalam dramatisasi; tunjuk barisnya.
@@ -106,7 +106,7 @@ tentang teks, bukan tentang kebenaran isinya.
   boleh menyiratkan tahu.
 - **Tidak menilai niat**: baris tanpa ID fakta adalah temuan
   ketertelusuran, bukan tuduhan pengarang mengarang.
-- **Tidak menggantikan gerbang bahan** pembentuk-naskah §7.1: audit
+- **Tidak menggantikan gerbang bahan** script-forge §7.1: audit
   analis adalah pembacaan kedua yang menunjuk baris; gerbang tetap
   dijalankan penulis + verdict user.
 - **Untuk FIKSI:** audit klaim diganti audit konsistensi terhadap

@@ -43,6 +43,10 @@ counting path for third-party scripts/transcripts remains).
 
 ## Version history
 
+- **1.0.2** (2026-12-02) — canonical naming: the paired skill's folder was
+  renamed `pembentuk-naskah` → `script-forge`; every "(folder
+  `pembentuk-naskah`)" qualifier removed — the installation prerequisite is
+  now simply "script-forge". No rule changes.
 - **1.0.1** (2026-12-02) — release hygiene: Tahap 1 tool commands now use
   the script-forge repo-relative path (`<script-forge>/scripts/naskah_cek.py`)
   instead of a machine-local workspace path; the script-forge installation

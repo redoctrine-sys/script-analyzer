@@ -1,0 +1,48 @@
+# script-analyzer
+
+A standalone skill for dissecting a SCRIPT (a text/markdown file: an
+in-house production-format script, a third-party script, or a plain
+transcript) into a layered, precision analysis report — the text counterpart
+of `video-analyzer`: that skill dissects the finished video, this one
+dissects its script. It measures before it interprets: base numbers come
+from a measurement tool, structural readings are tied to named frameworks,
+and every claim points at a line or chapter with a verbatim quote and an
+evidence label (`[TERBUKTI-TEKS]` / `[INFERENSI]` / `[TIDAK TERBACA]`).
+
+The skill is written in Bahasa Indonesia. It consumes the measurement tool
+of `script-forge` (lint / measure / contrast) rather than duplicating it;
+it dissects scripts — writing them remains `script-forge`'s job.
+
+## Contents
+
+- `SKILL.md` — the skill (≈550 lines): precision rules adapted to text,
+  four accepted input shapes, the 5-stage pipeline (intake → measure →
+  observed-axis classification → layered reading → report), batch mode with
+  author/channel profiles, and the 8-layer report format (evidence basis,
+  measured base numbers, observed JENIS/MODE/REGISTER classification,
+  structure & beats, hook & patterns, dialogue & voice, claim audit,
+  findings & recommendations, plus gaps and sources).
+- `references/kerangka-beat-skor.md` — named structure frameworks, beat
+  mapping (present-strong / present-weak / absent, each with evidence),
+  the 8-dimension evidence-based scoring engine (no score without a quoted
+  line; bands marked [T], uncalibrated), and the effort/impact
+  recommendation roadmap.
+- `references/taksonomi-hook-naskah.md` — the 7-category hook taxonomy in
+  its text form, madlib templates, textual pattern interrupts, and the CTA
+  inventory and mechanics.
+- `references/audit-klaim.md` — the claim-audit procedure: claim classes,
+  source-marking assessment, cross-check steps against a fact sheet, a
+  fiction consistency variant, and the falsification pass that actively
+  searches for lines that refute the analyst's own reading.
+
+## Version history
+
+- **1.0.0** (2026-12-02) — initial release: layered script dissection with
+  measured base numbers, observed-axis classification, beat mapping,
+  evidence-based 8-dimension scoring, claim audit with falsification pass;
+  methods absorbed (rewritten, MIT) from open-source screenplay/story
+  analysis skills.
+
+## License
+
+Proprietary — all rights reserved. See `LICENSE`.

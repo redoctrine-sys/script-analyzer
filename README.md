@@ -13,6 +13,12 @@ The skill is written in Bahasa Indonesia. It consumes the measurement tool
 of `script-forge` (lint / measure / contrast) rather than duplicating it;
 it dissects scripts — writing them remains `script-forge`'s job.
 
+**Prerequisite:** `script-forge` must be installed. The measurement tool
+(`scripts/naskah_cek.py`) and the K1–K8 mode bands
+(`references/mode-tutur.md` §4) both belong to script-forge; without it,
+the in-house-format path of this skill does not run (only the ad-hoc
+counting path for third-party scripts/transcripts remains).
+
 ## Contents
 
 - `SKILL.md` — the skill (≈550 lines): precision rules adapted to text,
@@ -37,6 +43,11 @@ it dissects scripts — writing them remains `script-forge`'s job.
 
 ## Version history
 
+- **1.0.1** (2026-12-02) — release hygiene: Tahap 1 tool commands now use
+  the script-forge repo-relative path (`<script-forge>/scripts/naskah_cek.py`)
+  instead of a machine-local workspace path; the script-forge installation
+  prerequisite is stated explicitly in SKILL.md and this README; skill naming
+  unified to "script-forge (folder `pembentuk-naskah`)". No rule changes.
 - **1.0.0** (2026-12-02) — initial release: layered script dissection with
   measured base numbers, observed-axis classification, beat mapping,
   evidence-based 8-dimension scoring, claim audit with falsification pass;

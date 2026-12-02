@@ -10,13 +10,14 @@ description: >-
   menunjuk baris/bab — dengan kutipan verbatim dan label bukti di
   setiap klaim. Padanan video-analyzer untuk masukan berupa teks:
   video-analyzer membedah video jadi, skill ini membedah naskahnya.
-  Mengkonsumsi naskah_cek.py milik pembentuk-naskah sebagai alat ukur
+  Mengkonsumsi naskah_cek.py milik script-forge (folder
+  `pembentuk-naskah`) sebagai alat ukur
   (lint/ukur/kontras), bukan menggantikannya. Use when the user says
   "analisis naskah ini", "bedah naskah", "script analyzer",
   "bedah transkrip ini", "pelajari naskah acuan", "cek naskah ini
   sebelum produksi", "bandingkan dua naskah ini", or pastes a script
   and wants to understand how it is built or whether it holds up.
-  BUKAN untuk menulis naskah (itu pembentuk-naskah) dan bukan untuk
+  BUKAN untuk menulis naskah (itu script-forge) dan bukan untuk
   QC video jadi (itu video-qa).
 ---
 
@@ -40,7 +41,7 @@ sendiri dan disesuaikan ke medium teks:
    voice/audio · art/visual, 1 file per objek) — diwarisi sebagai
    kebiasaan membedah per lapis dengan label bukti; di skill ini
    lapisnya disusun ulang untuk objek teks (lihat Format laporan).
-3. **Tiga sumbu pembentuk-naskah** — JENIS · MODE TUTUR · REGISTER
+3. **Tiga sumbu script-forge** — JENIS · MODE TUTUR · REGISTER
    dan metrik kontras K1–K8: di skill penulis sumbu itu *keputusan*;
    di sini sumbu itu *hasil amatan* — analis membaca apa yang
    sebenarnya dilakukan teks, lalu membandingkannya dengan yang
@@ -82,7 +83,7 @@ bukti yang bisa ditunjuk bukan analisis — itu karangan.**
 | Skill | Objek | Pertanyaan yang dijawab |
 |---|---|---|
 | **script-analyzer** (ini) | Berkas naskah / transkrip | "Bagaimana naskah ini dibangun, dan apakah ia menepati aturannya sendiri?" |
-| **pembentuk-naskah** (script-forge) | — (menulis) | "Tulis naskah baru dari riset." Analis tidak menulis ulang naskah; rekomendasi ≠ revisi. |
+| **script-forge** (folder `pembentuk-naskah`) | — (menulis) | "Tulis naskah baru dari riset." Analis tidak menulis ulang naskah; rekomendasi ≠ revisi. |
 | **naskah_cek.py** | Berkas naskah format kami | Alat UKUR (lint/ukur/kontras). Skill ini *menafsirkan* hasil ukurnya + membaca struktur; tidak menduplikasi hitungannya. |
 | **video-analyzer** | Video jadi (URL/file) | Bila objeknya video, pakai itu. Bila yang tersedia hanya transkripnya, pakai skill ini dan nyatakan di Basis bukti bahwa objeknya teks transkrip, bukan video. |
 | **video-qa** | Video produksi sendiri | QC rilis; analis naskah berhenti di teks. |
@@ -92,7 +93,7 @@ Dua mode pemakaian, dicatat di kepala laporan:
 - **Pra-produksi (naskah kami):** cek sebelum gerbang persetujuan /
   sebelum produksi — apakah angka, sumbu, struktur, dan audit
   faktanya beres. Temuan analis adalah *bahan* gerbang, bukan
-  pengganti verdict user (di pembentuk-naskah §7.4 verdict user tetap
+  pengganti verdict user (di script-forge §7.4 verdict user tetap
   kunci terakhir).
 - **Belajar pola (naskah pihak lain):** bedah untuk golden rules /
   bahan recreate. Klaim faktual di dalamnya **diinventaris, bukan
@@ -175,22 +176,31 @@ itu, bukan nomor karangan yang menyamar sebagai struktur asli.
 
 ### Tahap 1 — Ukur (alat dulu, baca kemudian)
 
-Untuk naskah format kami, jalankan alat milik pembentuk-naskah apa
-adanya (skill ini tidak menulis ulang hitungannya):
+Untuk naskah format kami, jalankan alat milik script-forge (folder
+`pembentuk-naskah`) apa adanya (skill ini tidak menulis ulang
+hitungannya):
+
+**Prasyarat keras:** script-forge harus terpasang. Alat ukur
+(`scripts/naskah_cek.py`) dan pita K1–K8 (`references/mode-tutur.md`
+§4) keduanya milik script-forge; tanpa instalasinya, jalur "naskah
+format kami" di Tahap 1 ini **tidak berjalan** — yang tersisa hanya
+jalur hitung sekali pakai untuk naskah pihak lain/transkrip polos di
+bawah. `<script-forge>` di perintah berikut = folder instalasi
+script-forge (folder `pembentuk-naskah` pada repo script-forge):
 
 ```
-python3 -I workspace/custom-skills/pembentuk-naskah/scripts/naskah_cek.py lint    <naskah.md> --bahasa id|en
-python3 -I workspace/custom-skills/pembentuk-naskah/scripts/naskah_cek.py ukur    <naskah.md> --bahasa id|en --tempo 2.3|2.5 [--mode DOKUMENTER|DRAMATIS]
-python3 -I workspace/custom-skills/pembentuk-naskah/scripts/naskah_cek.py kontras <A.md> <B.md> --bahasa id|en   # bila ada dua versi
+python3 -I <script-forge>/scripts/naskah_cek.py lint    <naskah.md> --bahasa id|en
+python3 -I <script-forge>/scripts/naskah_cek.py ukur    <naskah.md> --bahasa id|en --tempo 2.3|2.5 [--mode DOKUMENTER|DRAMATIS]
+python3 -I <script-forge>/scripts/naskah_cek.py kontras <A.md> <B.md> --bahasa id|en   # bila ada dua versi
 ```
 
 - Tempo estimasi durasi: **ID 2,3 kata/dtk**, **EN 2,5 kata/dtk**
-  (sama dengan acuan pembentuk-naskah §3.1; EN bertanda [T] di
+  (sama dengan acuan script-forge §3.1; EN bertanda [T] di
   sana dan tetap [T] di sini). `ukur` sudah menghitung durasi bicara
   + jeda tertulis + napas antar bab — pakai keluaran itu, jangan
   hitung ulang dengan cara lain.
 - Pita K1–K8 dan ambang kontras: `references/mode-tutur.md` §4 di
-  pembentuk-naskah adalah satu-satunya rujukan; jangan menyalin
+  script-forge adalah satu-satunya rujukan; jangan menyalin
   pitanya ke laporan sebagai milik skill ini — rujuk dan terapkan.
 - Untuk naskah tanpa tabel format kami (pihak lain / transkrip
   polos): hitung dengan skrip sekali pakai yang ditulis analis
@@ -421,7 +431,7 @@ Dua mode:
   tanggal · nama & tempat · sebab-akibat · totalitas/negasi ·
   kutipan yang disajikan sebagai ucapan nyata), tiap klaim dirujuk
   barisnya dan dikutip. Analis **tidak** menyatakan klaim benar atau
-  salah — verifikasi adalah pekerjaan riset (pembentuk-naskah §2),
+  salah — verifikasi adalah pekerjaan riset (script-forge §2),
   bukan analisis. Yang dinilai analis: apakah naskah *menandai*
   sumbernya sendiri (atribusi, rumusan berjarak) atau menyajikan
   klaim telanjang.
@@ -447,7 +457,7 @@ gerakan konkret pada teks ("pindahkan baris S31–S33 sebelum S20 agar
 payoff kursi terbayar", bukan "perbaiki struktur"). Pisahkan tegas:
 temuan terukur (dari lapis 1/6) vs penilaian `[INFERENSI]`. Analis
 tidak mengeksekusi rekomendasi — perbaikan adalah pekerjaan
-pembentuk-naskah / gerbang user.
+script-forge / gerbang user.
 
 - **Skor 8 dimensi (sub-bagian wajib):** premis & taruhan ·
   struktur & beat · kedalaman subjek/tokoh · eskalasi konflik &
@@ -487,7 +497,7 @@ jujur adalah bagian dari presisi, bukan kelemahan laporan.
 
 1. Menulis naskah baru, merevisi baris, atau "memperbaiki sambil
    menganalisis" — analis melaporkan; penulisan milik
-   pembentuk-naskah dan gerbang user.
+   script-forge dan gerbang user.
 2. Angka tanpa alat: taksiran kata, durasi, atau frekuensi dari
    kesan membaca.
 3. Memverifikasi (menyatakan benar/salah) klaim faktual naskah
@@ -529,7 +539,8 @@ jujur adalah bagian dari presisi, bukan kelemahan laporan.
 
 ## Hubungan dengan skill lain
 
-- **pembentuk-naskah (script-forge)** — pasangan dua arah: ia
+- **script-forge (folder `pembentuk-naskah`)** — pasangan dua arah
+  dan **prasyarat instalasi** skill ini: ia
   MENULIS, skill ini MEMBEDAH. Keluarannya (`naskah_cek.py`,
   pita mode di `references/mode-tutur.md` §4, doktrin hook §4)
   adalah alat dan rujukan skill ini; temuan skill ini adalah bahan

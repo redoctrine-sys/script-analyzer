@@ -240,7 +240,7 @@ menulis kurva tekanan.
 
 - Banyak naskah: tetap 1 file per naskah; jangan menggabung bedah
   beberapa naskah jadi satu file ringkasan — ringkasan tanpa bedah
-  per naskah adalah katalog, bukan analisis (pelajaran batch analisis awal:
+  per naskah adalah katalog, bukan analisis (pelajaran batch 1 A1:
   lapis yang belum berbasis bedah isi wajib dinyatakan begitu).
 - **Profil penulis/kanal:** bila ≥3 naskah dari sumber yang sama
   sudah dianalisis, distilasi satu file profil per sumber: kategori
@@ -304,6 +304,12 @@ disebut per kelompok angka:
   100 kata (keduanya leksikon [T] dari alat — labeli begitu).
 - Hasil lint diringkas per kategori (jumlah temuan + contoh baris),
   sebagai bahan keputusan manusia — lint bukan vonis.
+- **Banding pita acuan [T]** (perbaikan C8, 2026-12-03) — opsional; **wajib dalam mode
+  banding**. Bila `pita-acuan-<kanal>.json` ada (format: video-analyzer
+  §Mode banding), tampilkan per metrik: nilai naskah · rentang acuan ·
+  selisih, untuk kata/kalimat, fragmen ≤4 kata %, target WPM, jarak
+  re-hook maks (`jarak_loop_maks`), atribusi/100 kata. Berlabel [T]
+  selama acuan <3 video; tanpa berkas: tulis "TIDAK ADA DATA acuan".
 
 **(2) Klasifikasi sumbu — teramati vs dideklarasikan.** Tiga baris
 putusan, masing-masing: *teramati* (dengan bukti) vs *dideklarasikan*
@@ -439,6 +445,12 @@ Dua mode:
   dicocokkan ke lembar; dramatisasi bertanda `rekon=` dihitung
   (% lapis 1–2 terhadap batas 15%); uji hapus-rekon dinyatakan
   lolos/gagal sejauh bisa dibaca dari teks.
+- **Audit kebocoran teks penonton** (perbaikan C1/A2, 2026-12-03): kolom yang tampil ke
+  penonton (kartu, label, keterangan, DISCLAIMER, judul bab,
+  deskripsi, niat visual) di-grep terhadap pola kode internal
+  (`S/D/F/KF/SH/C-nn`, `K1–K9`, `KONFLIK`/`celah`/`lembar fakta`/
+  `rakitan`/`rekon`); satu hit = temuan merah lapis (6) dengan
+  baris ditunjuk (langkah 7 cek silang, `references/audit-klaim.md`).
 - **Pas falsifikasi (wajib, untuk temuan utama):** sebelum laporan
   ditutup, bacaan analis sendiri diserang — untuk tiap temuan
   utama (lapis (3), (6), (7)): rumuskan diagnosis tandingan yang
@@ -518,6 +530,8 @@ jujur adalah bagian dari presisi, bukan kelemahan laporan.
     Journey, dsb.) sebagai vonis lulus/gagal — kerangka adalah
     alat baca; standar akhirnya adalah janji naskah itu sendiri
     dan aturan jenis/modenya.
+11. "Dalam pita mode" ditulis sebagai vonis mutu (perbaikan C8, 2026-12-03). Tulis "patuh
+    mode" dan, bila ada, posisinya terhadap acuan (pita acuan [T]).
 
 ## Workflow ringkas
 

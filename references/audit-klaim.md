@@ -98,6 +98,16 @@ tentang teks, bukan tentang kebenaran isinya.
    periksa apakah naskah menanganinya sesuai catatan lembar
    (kisaran / atribusi per sumber / dibuang) atau diam-diam memilih
    satu pihak — tunjuk barisnya.
+7. **Audit kebocoran teks penonton** (perbaikan C1/A2, 2026-12-03) (usulan S-4): semua kolom
+   yang akan tampil ke penonton — kartu, label, keterangan,
+   DISCLAIMER, judul bab, deskripsi, teks di kolom niat visual —
+   di-grep terhadap daftar pola kode internal yang sama dengan
+   pemeriksa layar video-analyzer (`ukur_teks_layar.py`):
+   `\b(S|D|F|KF|SH|C)-?\d{1,3}\b`, `\bK[1-9]\b`, dan frasa kerja
+   `konflik terbuka`, `tabel konflik`, `perlakuan konflik`, `celah
+   terbuka`, `celah riset`, `lembar fakta`, `rakitan`, `rekon` (tak
+   peka huruf; kata umum "konflik"/"celah" dalam narasi tidak dipola). Satu hit = temuan MERAH di lapis (6), tunjuk
+   barisnya dan kutip teksnya.
 
 ## Yang tidak dilakukan audit ini
 

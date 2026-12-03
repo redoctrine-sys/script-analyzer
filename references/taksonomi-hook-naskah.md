@@ -30,6 +30,9 @@ ke kata dengan tempo acuan yang sama:
 | Hook (15 dtk) | ±35 kata pertama | ±38 kata pertama |
 | Janji terbayar (30 dtk) | ±70 kata pertama | ±75 kata pertama |
 
+- Tempo (perbaikan C8, 2026-12-03): tempo = tempo VO terukur/terkunci proyek bila
+  diketahui (mis. Helio 2,03; vo-manifest produksi-vo); 2,3 hanya
+  bawaan bila tidak ada; jendela ditulis bersama tempo yang dipakai.
 - Hitung kata dari baris pertama narasi (bukan dari judul/header).
 - Kutip persis rentang jendela hook di laporan — pembaca harus bisa
   memeriksa putusan kategori dari kutipan itu sendiri.

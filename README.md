@@ -43,6 +43,7 @@ counting path for third-party scripts/transcripts remains).
 
 ## Version history
 
+- **1.0.3** (2026-12-03) — review-round additions, from an Opus-led fix round against a combined three-lens critique: the claim audit gains step 7, a viewer-text leakage audit (internal IDs and working terms that would leak into on-screen text, using the same narrowed working-phrase patterns as script-forge's `bocor-internal` lint); layer (1) gains a reference-band comparison [T] (with the standing warning that "inside the mode band" is not a quality verdict, now prohibition 11); and the hook taxonomy's hook-window tempo follows the measured VO tempo instead of an assumed one.
 - **1.0.2** (2026-12-02) — canonical naming: the paired skill's folder was
   renamed `pembentuk-naskah` → `script-forge`; every "(folder
   `pembentuk-naskah`)" qualifier removed — the installation prerequisite is
